@@ -1,6 +1,6 @@
 {
   "name": "coding-rules",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "description": "Skills synced daily from upstream GitHub repos: anti-slop rules and engineering-book rules.",
   "author": {
     "name": "amanetize"
